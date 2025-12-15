@@ -1,0 +1,4 @@
+# @package _global_
+optimizer:
+  _target_: torch.optim.Adagrad
+  lr: 1e-2
